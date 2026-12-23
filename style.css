@@ -1,0 +1,48 @@
+
+/* ELFARIA - ICE BLUE PS4 THEME */
+
+.controller.ds4 {
+    background: transparent !important;
+}
+
+.ds4 .triggers {
+    opacity: 1;
+}
+
+.ds4 .trigger {
+    background: linear-gradient(145deg, #ffffff, #a8dfff) !important;
+    border: 2px solid #70caff !important;
+}
+
+.ds4 .bumpers {
+    background: linear-gradient(145deg, #ffffff, #a8dfff) !important;
+}
+
+.ds4 .touchpad {
+    background: linear-gradient(145deg, #ffffff, #c8ecff) !important;
+    border: 3px solid #74caff !important;
+    box-shadow: 0 0 12px #65c8ff;
+}
+
+.ds4 .face {
+    background: linear-gradient(145deg, #ffffff, #b8e6ff) !important;
+    border: 2px solid #74caff !important;
+    box-shadow: 0 0 9px #8bd5ff;
+}
+
+.ds4 .stick {
+    background: radial-gradient(circle, #ffffff, #8acfff) !important;
+    border: 2px solid #64bfff !important;
+}
+
+.ds4 .dpad {
+    filter: brightness(1.5) saturate(.5);
+}
+
+.ds4 .meta {
+    background: #d9f1ff !important;
+}
+
+.ds4 .abxy {
+    filter: hue-rotate(165deg) saturate(.7);
+}
